@@ -1,0 +1,1 @@
+{"snapshot_date":"2026-12-01","games":[{"id":"g1","name":"Seven days","visits":9000,"favorites":720,"avg_session_min":20,"days_since_release":12,"daily_visits":[180,260,380,560,820,1200,1760]},{"id":"g2","name":"Established","visits":51000,"favorites":2500,"avg_session_min":12,"days_since_release":50,"daily_visits":[1000,1000,1000,1000,1000,1000,1000]}]}
